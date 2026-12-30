@@ -1,7 +1,7 @@
 #! /bin/sh
 
 # build
-docker build -t ghcr.io/pdfarranger/wine-mingw64:1.10.0 .
+docker build -t ghcr.io/pdfarranger/wine-mingw64:1.11.0 .
 
 # push
-docker push ghcr.io/pdfarranger/wine-mingw64:1.10.0
+docker push ghcr.io/pdfarranger/wine-mingw64:1.11.0
